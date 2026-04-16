@@ -1,0 +1,55 @@
+.App {
+  text-align: center;
+}
+
+.iconbutton{
+
+  transition: all .2s !important;
+}
+
+.iconbutton:hover{
+
+  background-color: #c5c5c5 !important;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, .4);
+
+}
+
+.card{
+
+  transition: all .2s !important;
+}
+
+.card:hover{
+
+  padding-top: 20px;
+  padding-bottom: 20px;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, .4); 
+}
+
+@font-face{
+
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Regular.ttf");
+  font-weight: normal;
+}
+
+@font-face{
+
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Bold.ttf");
+  font-weight: bold;
+}
+
+@font-face{
+
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Black.ttf");
+  font-weight: 900;
+}
+
+@font-face{
+
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Light.ttf");
+  font-weight: 200;
+}
